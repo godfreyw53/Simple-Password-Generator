@@ -25,7 +25,12 @@ password.addEventListener(('click'),()=>{
 
 
 copy.addEventListener('click',()=>{
+  if(passwordBox.select()===''){
+    alert('The input box must not be empty');
+  }else{
   passwordBox.select();
   document.execCommand('copy');
+  }
+  
 });
 
